@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Programs:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Programs_jar</output-path>
+    <root id="archive" name="Programs.jar">
+      <element id="module-output" name="Programs" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/src/program6/jl1.0.1.jar" path-in-jar="/" />
+      <element id="library" level="project" name="jl1.0.1" />
+      <element id="module-source" name="Programs" />
+    </root>
+  </artifact>
+</component>
